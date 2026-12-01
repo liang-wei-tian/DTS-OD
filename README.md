@@ -1,17 +1,16 @@
-# 提交材料总说明
+# Submission Materials Overview
 
-最后核对：2026-12-01
+Last checked: 2026-12-01
 
-## 1. 内容
+## 1. Contents
 
-本目录用于提供论文结果所需的数据、标签、特征、模型和复现代码。
+This directory provides the data, labels, features, models, and reproduction code required for the results reported in the manuscript.
 
-文件大小和校验值见 `paper_submission/FILE_MANIFEST.csv`。
 
-## 2. 目录结构
+## 2. Directory Structure
 
 ```text
-论文最终材料汇总_20261020/
+
 ├── README.md
 └── paper_submission/
     ├── 01_source_data/
@@ -21,154 +20,140 @@
     ├── 05_main_model/
     ├── 06_cross_batch_validation/
     ├── 07_final_results/
-    ├── requirements.txt
-    └── FILE_MANIFEST.csv
+    └── requirements.txt
 ```
 
-## 3. 队列与标签
+## 3. Cohorts and Labels
 
-### 第一批
+### First Batch
 
-- 品种数：41。
-- 生长生理指标：25 项。
-- 标签指标筛选：按 NaCl/CK 比值的品种间 CV，剔除 CV<0.15 的指标后保留 19 项；再按生理功能分为膜完整性、离子稳态和生长维持三个维度，每个维度保留 3 项，共 9 项。
-- 类别配额：敏感 12、中耐 16、高耐 13。
-- 生长、生理数据表列名以 `_mean` 结尾，表示三次重复的平均值。
-维度占比：膜完整性 30.4%，离子稳态 27.7%，生长维持 42.0%。
+- Number of varieties: 41.
+- Number of growth and physiological traits: 25.
+- Label trait selection: the between-variety coefficient of variation (CV) of the NaCl/CK ratio was used to exclude traits with CV < 0.15, leaving 19 traits. These traits were then divided by physiological function into three dimensions: membrane integrity, ion homeostasis, and growth maintenance. Three traits were retained from each dimension, giving nine traits in total.
+- Class quotas: 12 salt-sensitive, 16 moderately tolerant, and 13 highly tolerant varieties.
+- Columns in the growth and physiological data tables ending in `_mean` represent the mean of three replicates.
+- Dimension weights: membrane integrity 30.4%, ion homeostasis 27.7%, and growth maintenance 42.0%.
 
-### 第二批
+### Second Batch
 
-- 材料数：68。
-- 每个品种记录 20 个单株的盐害等级，等级为 1–5。
-- 每个品种的 DI：
+- Number of accessions: 68.
+- For each accession, the salt damage grade of 20 individual plants was recorded on a scale from 1 to 5.
+- The DI for each accession was calculated as:
 
 ```text
 DI = (1*n1 + 2*n2 + 3*n3 + 4*n4 + 5*n5) / (5*20) * 100
 ```
 
-- 68 个品种的 DI 范围为 28–91。
-- 按 DI 从高到低划分：敏感 24、中耐 22、耐盐 22。
-- 68 个 DI 均可由对应的 20 个单株等级计算得到。
+- The DI values of the 68 accessions ranged from 28 to 91.
+- The accessions were divided in descending order of DI into 24 salt-sensitive, 22 moderately tolerant, and 22 salt-tolerant accessions.
+- Each of the 68 DI values can be calculated from the corresponding grades of 20 individual plants.
 
-相关文件：
+Related files:
 
 - `paper_submission/02_labels/第二批68品种_单株耐盐等级.csv`
 - `paper_submission/02_labels/第二批68品种_DI值.csv`
 - `paper_submission/02_labels/第二批68品种_模型标签.csv`
 
-`第二批68品种_单株耐盐等级.csv` 采用单株为行、品种为列：第一列为
-`plant_id`（P1–P20），其余 68 列为 `b1–b68`。
+`第二批68品种_单株耐盐等级.csv` uses individual plants as rows and accessions as columns. The first column is `plant_id` (P1–P20), and the remaining 68 columns are `b1–b68`.
 
-`02_labels/` 保留的其他标签文件：
+Other label files retained in `02_labels/`:
 
-- 第一批逐材料标签：`第一批41品种D值与耐盐等级.csv`
-- 第一批完整标签报告：`品种耐盐标签报告.csv`
-- 第一批材料编号：`varieties.npy`
-- 第一批类别数组：`labels_41.npy`
-- 指标权重与维度权重：`指标权重.csv`、`维度权重.csv`
-- 类别分布：`标签分布.csv`
-- 指标、权重和 D 值边界：`label_indicators.json`
+- First-batch labels for each accession: `第一批41品种D值与耐盐等级.csv`
+- Complete first-batch label report: `品种耐盐标签报告.csv`
+- First-batch accession IDs: `varieties.npy`
+- First-batch class array: `labels_41.npy`
+- Trait weights and dimension weights: `指标权重.csv`, `维度权重.csv`
+- Class distribution: `标签分布.csv`
+- Traits, weights, and D-score boundaries: `label_indicators.json`
 
-## 4. 特征与模型
+## 4. Features and Models
 
-- 原始图像特征：456D，包括 380D 纹理特征和 76D 光谱图像特征。
-- 固定变换：纹理 PCA 32D、光谱图像 PCA 16D、纹理–光谱正交解耦、MI 筛选、二阶交互，最终保留 20D。
-- 固定 20D 变换只在第一批 41 个品种上拟合。
-- 第二批直接应用该固定变换，不重新拟合 PCA、正交解耦或 MI。
-- 第二批固定划分：54 份训练、14 份独立测试。
-- 嵌套 LOVO：每个外层折使用 53 份训练，内层使用 52 份训练；健康纹理基线在每一折重新计算。
-- 最终独立测试：使用 54 份训练 CK 构建健康纹理基线，14 份测试 CK 不参与基线。
-- 所有模型评价均以品种/材料为独立单位，不使用图像级交叉验证。
+- Raw image features: 456D, comprising 380D texture features and 76D spectral image features.
+- Fixed transformation: texture PCA to 32D, spectral image PCA to 16D, texture-spectral orthogonal decoupling, MI selection, and second-order interactions, with 20D retained in the final representation.
+- The fixed 20D transformation was fitted only on the 41 first-batch varieties.
+- The fixed transformation was applied directly to the second batch without refitting PCA, orthogonal decoupling, or MI.
+- Fixed split for the second batch: 54 accessions for training and 14 for independent testing.
+- Nested LOVO: each outer fold used 53 training accessions, and each inner fold used 52 training accessions. The healthy texture baseline was recalculated within every fold.
+- Final independent test: the healthy texture baseline was constructed using the 54 training CK accessions. The CK data from the 14 test accessions were not used in the baseline.
+- All model evaluations used varieties or accessions as independent units. Image-level cross-validation was not used.
 
-特征文件的用途区分：
+Distinction between the feature files:
 
-- `04_feature_engineering/data/features_all.npy`：第一批已标准化的 456D
-  开发集特征缓存，用于分类器比较；其数值尺度与
-  `Raw456D_Fixed20D_特征导出_41plus68.xlsx` 中的原始 456D 特征不同。
-- `04_feature_engineering/data/X_final_20d.npy`：第一批最终固定 20D 特征，
-  与 `第一批41品种D值与耐盐等级.csv` 配合可复现 37/41 的第一批 LOVO 结果。
-- `07_final_results/batch1_41/fixed20d_transform_parameters_and_indices.npz`：
-  固定变换的完整参数，包括标准化参数、PCA 载荷、正交投影、MI 索引和
-  多项式幂次。
-- 将上述 NPZ 应用于目标批次的 456D 原始特征即可复现固定 20D 变换；
-  若要从原始 HIPS 图像重新提取，则还需要外部原始图像。
-- 顶部单独保存的 PCA 和正交投影数组是开发阶段的中间核对数组，不作为
-  最终固定变换参数的替代文件。
+- `04_feature_engineering/data/features_all.npy`: standardized 456D development-set feature cache for the first batch, used for classifier comparisons. Its numerical scale differs from the raw 456D features in `Raw456D_Fixed20D_特征导出_41plus68.xlsx`.
+- `04_feature_engineering/data/X_final_20d.npy`: final fixed 20D features for the first batch. Together with `第一批41品种D值与耐盐等级.csv`, this file can reproduce the first-batch LOVO result of 37/41.
+- `07_final_results/batch1_41/fixed20d_transform_parameters_and_indices.npz`: complete parameters of the fixed transformation, including standardization parameters, PCA loadings, orthogonal projection, MI indices, and polynomial powers.
+- Applying this NPZ file to the 456D raw features of a target batch reproduces the fixed 20D transformation. Re-extraction from the original HIPS images requires the external raw image data.
+- The PCA and orthogonal projection arrays stored separately at the top level are intermediate arrays used for checks during development. They are not substitutes for the final fixed transformation parameters.
 
-主要结果：
+Main results:
 
-- 第一批：37/41，Accuracy 90.24%，macro-F1 0.906。
-- 第一批 37/41 是在全部 41 个品种上构建并固定特征表示后，对分类器执行
-  LOVO 得到的开发集结果；它不是逐折重新拟合 PCA、正交投影或 MI 的嵌套结果。
-- 第二批嵌套 LOVO：49/54，Accuracy 90.74%，macro-F1 0.907。
-- 第二批独立测试：13/14，Accuracy 92.86%，macro-F1 0.926。
-- 嵌套 LOVO 总体 AUC：0.987。
-- 独立测试唯一错误为中耐判为耐盐，属于相邻等级错误。
-- 固定配置、完整基线条件下的 52/54（96.3%）是描述性基线比较结果，不是嵌套 LOVO 结果。
+- First batch: 37/41, Accuracy 90.24%, macro-F1 0.906.
+- The first-batch result of 37/41 is a development-set result obtained by constructing and fixing the feature representation on all 41 varieties and then performing LOVO on the classifier. It is not a nested result in which PCA, orthogonal projection, or MI was refitted in each fold.
+- Second-batch nested LOVO: 49/54, Accuracy 90.74%, macro-F1 0.907.
+- Second-batch independent test: 13/14, Accuracy 92.86%, macro-F1 0.926.
+- Overall AUC for nested LOVO: 0.987.
+- The only independent-test error was a moderately tolerant accession classified as salt-tolerant, which is an adjacent-class error.
+- The result of 52/54 (96.3%) under the fixed configuration and complete baseline conditions is a descriptive baseline comparison, not a nested LOVO result.
 
-## 5. 第二批结果文件
+## 5. Second-Batch Result Files
 
 `paper_submission/07_final_results/batch2_68/`
 
-- `split_manifest_54_14.csv`：54/14 固定划分和类别标签。
-- `nested_lovo/`：
-  - 54 个外层模型
-  - 每个外层折的参数
-  - 54 份外层预测
-  - 嵌套 LOVO 指标
-  - 每种外层折对应的 20D 特征，共 2,916 行
-- `independent_test/`：
-  - 1 个最终模型
-  - 模型参数
-  - 14 份测试预测
-  - 独立测试指标
-  - 全部 68 份材料训练基线下的 20D 特征
-- `baselines/`：
-  - 独立测试 54 份训练 CK 基线
-  - 54 组嵌套外层 CK 基线
-  - 第一批 41 份 CK 基线
-  - 95 份未校正组合基线
-  - 95 份位置–尺度校正组合基线
-  - 基线比较与敏感性结果
+- `split_manifest_54_14.csv`: fixed 54/14 split and class labels.
+- `nested_lovo/`:
+  - 54 outer models
+  - parameters for each outer fold
+  - 54 outer-fold predictions
+  - nested LOVO metrics
+  - 20D features for each outer fold, with 2,916 rows in total
+- `independent_test/`:
+  - one final model
+  - model parameters
+  - 14 test predictions
+  - independent-test metrics
+  - 20D features under the training baseline using all 68 accessions
+- `baselines/`:
+  - independent-test baseline using CK data from the 54 training accessions
+  - 54 outer-fold CK baselines for nested LOVO
+  - CK baseline for the 41 first-batch accessions
+  - combined baseline for the 95 uncorrected accessions
+  - combined position-scale corrected baseline for the 95 accessions
+  - baseline comparisons and sensitivity results
 
-基线口径说明：
+Baseline definitions:
 
-- 嵌套 LOVO 的每个外层折使用剩余 53 份训练 CK 重建基线；内层调参时进一步
-  使用 52 份 CK 重建。`nested_lovo_outer_ck_baselines.csv` 保存 54 组外层
-  基线，内层基线由 `run_final_41plus68_rf.py` 在运行时重建。
-- 独立测试使用全部 54 份训练 CK 基线，不使用 14 份测试 CK；该基线不属于
-  嵌套训练基线。
-- 第一批 CK 基线、95 份组合基线和基线数量敏感性分析用于来源比较，采用
-  固定 RF 配置，不是嵌套 LOVO 结果。
+- In nested LOVO, each outer fold reconstructed the baseline using the remaining 53 training CK accessions. During inner hyperparameter tuning, the baseline was further reconstructed using 52 CK accessions. `nested_lovo_outer_ck_baselines.csv` contains the 54 outer-fold baselines, while the inner baselines are reconstructed at runtime by `run_final_41plus68_rf.py`.
+- The independent test used the baseline constructed from all 54 training CK accessions and did not use the 14 test CK accessions. This baseline was not a nested training baseline.
+- The first-batch CK baseline, the combined baseline for 95 accessions, and the baseline-size sensitivity analysis were used for source comparisons under a fixed RF configuration. They are not nested LOVO results.
 
-## 6. 图像特征提取
+## 6. Image Feature Extraction
 
-`03_feature_extraction/extract_supplement_strict_features.py` 的处理流程：
+Processing steps in `03_feature_extraction/extract_supplement_strict_features.py`:
 
-- 对 970 nm 近红外通道的非零像素应用 Otsu 阈值，构建叶片掩膜。
-- 19 个波段使用同一个叶片 ROI。
-- 图像和掩膜裁剪到同一最小外接矩形。
-- 图像缩放到 128×128，使用抗锯齿插值；掩膜使用最近邻插值。
-- 每个波段至少需要 100 个有效叶片像素。
-- GLCM 只使用位于叶片掩膜内的像素对。
-- 图像统计量和 GLCM 均不使用背景像素。
+- Otsu thresholding was applied to nonzero pixels in the 970 nm near-infrared channel to construct the leaf mask.
+- The same leaf ROI was used for all 19 bands.
+- The image and mask were cropped to the same minimum bounding rectangle.
+- Images were resized to 128×128 using anti-aliased interpolation, and masks were resized using nearest-neighbor interpolation.
+- Each band was required to contain at least 100 valid leaf pixels.
+- GLCM calculations used only pixel pairs within the leaf mask.
+- Image statistics and GLCM calculations did not use background pixels.
 
-逐图光谱图像特征保存为：
+Per-image spectral image features were saved as:
 
 - `41品种_spectral_image_features_per_image.pkl`
 - `68品种_spectral_image_features_per_image.pkl`
 
-对应的字段名为 `spectral_image_features`。
+The corresponding field name is `spectral_image_features`.
 
-## 7. 复现
+## 7. Reproduction
 
-在 `paper_submission/` 下运行：
+Run the following command in `paper_submission/`:
 
 ```bash
 python3 06_cross_batch_validation/run_final_41plus68_rf.py
 ```
 
-脚本会写入：
+The script writes outputs to:
 
 ```text
 07_final_results/batch2_68/nested_lovo/
@@ -176,16 +161,15 @@ python3 06_cross_batch_validation/run_final_41plus68_rf.py
 07_final_results/batch2_68/baselines/
 ```
 
-第一批复现：
+To reproduce the first-batch result:
 
 ```bash
 python3 05_main_model/reproduce_fixed20d_lovo.py
 ```
 
-应得到 37/41、Accuracy 90.2439%、macro-F1 0.906292。
+The expected result is 37/41, Accuracy 90.2439%, and macro-F1 0.906292.
 
-## 8. 文件校验
+## 8. File Verification
 
-- 第一批编号：`v1–v41`。
-- 第二批编号：`b1–b68`。
-- `paper_submission/FILE_MANIFEST.csv` 记录文件大小与 SHA-256。
+- First-batch IDs: `v1–v41`.
+- Second-batch IDs: `b1–b68`.
