@@ -1,0 +1,163 @@
+{
+  "normalization": "Mean absolute SHAP importance was calculated within each band before the 19 spectral and 19 texture bands were normalized together.",
+  "spectral_raw_features_per_band": 4,
+  "texture_raw_features_per_band": 20,
+  "spectral_total_pct": 29.597101753038338,
+  "texture_total_pct": 70.40289824696166,
+  "top_spectral_bands": [
+    {
+      "wavelength_nm": 630,
+      "contribution_pct": 2.9033332689168883
+    },
+    {
+      "wavelength_nm": 970,
+      "contribution_pct": 2.071277723027225
+    },
+    {
+      "wavelength_nm": 365,
+      "contribution_pct": 1.9234228599136487
+    },
+    {
+      "wavelength_nm": 645,
+      "contribution_pct": 1.9066669496446702
+    },
+    {
+      "wavelength_nm": 490,
+      "contribution_pct": 1.6622541680080118
+    },
+    {
+      "wavelength_nm": 940,
+      "contribution_pct": 1.6281254939115641
+    },
+    {
+      "wavelength_nm": 590,
+      "contribution_pct": 1.623209739676508
+    },
+    {
+      "wavelength_nm": 430,
+      "contribution_pct": 1.5702492899449594
+    },
+    {
+      "wavelength_nm": 570,
+      "contribution_pct": 1.5499116718309809
+    },
+    {
+      "wavelength_nm": 880,
+      "contribution_pct": 1.534792673187529
+    },
+    {
+      "wavelength_nm": 780,
+      "contribution_pct": 1.509432670553488
+    },
+    {
+      "wavelength_nm": 660,
+      "contribution_pct": 1.4613889304915455
+    },
+    {
+      "wavelength_nm": 405,
+      "contribution_pct": 1.4228987186835937
+    },
+    {
+      "wavelength_nm": 540,
+      "contribution_pct": 1.2638965532734245
+    },
+    {
+      "wavelength_nm": 470,
+      "contribution_pct": 1.1913111025692864
+    },
+    {
+      "wavelength_nm": 515,
+      "contribution_pct": 1.1811542162915583
+    },
+    {
+      "wavelength_nm": 450,
+      "contribution_pct": 1.1327419010259927
+    },
+    {
+      "wavelength_nm": 850,
+      "contribution_pct": 1.1174695260849727
+    },
+    {
+      "wavelength_nm": 690,
+      "contribution_pct": 0.9435642960024885
+    }
+  ],
+  "top_texture_bands": [
+    {
+      "wavelength_nm": 880,
+      "contribution_pct": 4.611454175608835
+    },
+    {
+      "wavelength_nm": 690,
+      "contribution_pct": 4.547257974850843
+    },
+    {
+      "wavelength_nm": 780,
+      "contribution_pct": 4.534630336709507
+    },
+    {
+      "wavelength_nm": 365,
+      "contribution_pct": 4.3695226347467555
+    },
+    {
+      "wavelength_nm": 850,
+      "contribution_pct": 4.3342887312345075
+    },
+    {
+      "wavelength_nm": 645,
+      "contribution_pct": 4.325938846656662
+    },
+    {
+      "wavelength_nm": 470,
+      "contribution_pct": 4.176172749370209
+    },
+    {
+      "wavelength_nm": 940,
+      "contribution_pct": 3.7292465388526166
+    },
+    {
+      "wavelength_nm": 405,
+      "contribution_pct": 3.722787508693536
+    },
+    {
+      "wavelength_nm": 630,
+      "contribution_pct": 3.4973879322015926
+    },
+    {
+      "wavelength_nm": 660,
+      "contribution_pct": 3.491000665911777
+    },
+    {
+      "wavelength_nm": 430,
+      "contribution_pct": 3.3682103219722292
+    },
+    {
+      "wavelength_nm": 970,
+      "contribution_pct": 3.3099532063436
+    },
+    {
+      "wavelength_nm": 490,
+      "contribution_pct": 3.2853517995853956
+    },
+    {
+      "wavelength_nm": 450,
+      "contribution_pct": 3.2543205370147064
+    },
+    {
+      "wavelength_nm": 515,
+      "contribution_pct": 3.1707425396745417
+    },
+    {
+      "wavelength_nm": 590,
+      "contribution_pct": 3.0494803066647305
+    },
+    {
+      "wavelength_nm": 570,
+      "contribution_pct": 2.899252968117607
+    },
+    {
+      "wavelength_nm": 540,
+      "contribution_pct": 2.7258984727520206
+    }
+  ]
+}

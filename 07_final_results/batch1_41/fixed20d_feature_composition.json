@@ -1,0 +1,110 @@
+{
+  "counts": {
+    "Texture x Texture": 9,
+    "Texture x Spectral": 8,
+    "Spectral x Spectral": 2,
+    "Main effect": 1
+  },
+  "features": [
+    {
+      "name": "T12×T11",
+      "category": "Texture x Texture",
+      "mi": 0.3051653277075361
+    },
+    {
+      "name": "S7×T25",
+      "category": "Texture x Spectral",
+      "mi": 0.2878066362634788
+    },
+    {
+      "name": "T19×T1",
+      "category": "Texture x Texture",
+      "mi": 0.28137791165213755
+    },
+    {
+      "name": "S16×T18",
+      "category": "Texture x Spectral",
+      "mi": 0.2782853697762684
+    },
+    {
+      "name": "T12×T7",
+      "category": "Texture x Texture",
+      "mi": 0.25965976529984514
+    },
+    {
+      "name": "S16×S10",
+      "category": "Spectral x Spectral",
+      "mi": 0.24944797846813715
+    },
+    {
+      "name": "S3×T29",
+      "category": "Texture x Spectral",
+      "mi": 0.23882022787210166
+    },
+    {
+      "name": "S3×T12",
+      "category": "Texture x Spectral",
+      "mi": 0.22916604099409854
+    },
+    {
+      "name": "T19",
+      "category": "Main effect",
+      "mi": 0.21224862381522258
+    },
+    {
+      "name": "S10×T29",
+      "category": "Texture x Spectral",
+      "mi": 0.20877443077106772
+    },
+    {
+      "name": "T24×T14",
+      "category": "Texture x Texture",
+      "mi": 0.2064477512460572
+    },
+    {
+      "name": "S3×S15",
+      "category": "Spectral x Spectral",
+      "mi": 0.2043404824922579
+    },
+    {
+      "name": "T10×T8",
+      "category": "Texture x Texture",
+      "mi": 0.2012962097702391
+    },
+    {
+      "name": "T16×T14",
+      "category": "Texture x Texture",
+      "mi": 0.19859188454271104
+    },
+    {
+      "name": "T13×T21",
+      "category": "Texture x Texture",
+      "mi": 0.19817844351099412
+    },
+    {
+      "name": "T24×S14",
+      "category": "Texture x Spectral",
+      "mi": 0.19816447441147012
+    },
+    {
+      "name": "T25×T8",
+      "category": "Texture x Texture",
+      "mi": 0.1961054561939155
+    },
+    {
+      "name": "T2×T17",
+      "category": "Texture x Texture",
+      "mi": 0.1897533783465195
+    },
+    {
+      "name": "S3×T21",
+      "category": "Texture x Spectral",
+      "mi": 0.1844549155978943
+    },
+    {
+      "name": "S10×T12",
+      "category": "Texture x Spectral",
+      "mi": 0.18008648194323396
+    }
+  ]
+}

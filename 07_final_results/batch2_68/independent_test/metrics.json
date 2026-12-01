@@ -1,0 +1,110 @@
+{
+  "evaluation": "independent_test",
+  "feature_columns": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20"
+  ],
+  "model_parameters": {
+    "n_estimators": 100,
+    "max_depth": 5,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "test_class_counts": {
+    "敏感": 5,
+    "中耐": 5,
+    "耐盐": 4
+  },
+  "metrics": {
+    "n_correct": 13,
+    "n_total": 14,
+    "accuracy": 0.9285714285714286,
+    "macro_f1": 0.9259259259259259,
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "classification_report": {
+      "敏感": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "中耐": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "耐盐": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "accuracy": 0.9285714285714286,
+      "macro avg": {
+        "precision": 0.9333333333333332,
+        "recall": 0.9333333333333332,
+        "f1-score": 0.9259259259259259,
+        "support": 14.0
+      },
+      "weighted avg": {
+        "precision": 0.9428571428571428,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9285714285714286,
+        "support": 14.0
+      }
+    },
+    "errors": [
+      {
+        "variety": "b16",
+        "true_label": 1,
+        "true_name": "中耐",
+        "predicted_label": 2,
+        "predicted_name": "耐盐"
+      }
+    ],
+    "auc": {
+      "macro_ovr": 1.0,
+      "salt_sensitive": 1.0,
+      "moderately_tolerant": 1.0,
+      "salt_tolerant": 1.0
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "normalization": "Texture bands are normalized within texture, spectral bands within spectral, and the combined panel is normalized across all 38 band groups.",
+  "spectral_raw_features_per_band": 4,
+  "texture_raw_features_per_band": 20,
+  "totals": {
+    "spectral_total_pct": 29.59710175303833,
+    "texture_total_pct": 70.40289824696167
+  },
+  "top_texture_bands": [
+    {
+      "wavelength_nm": 880,
+      "within_group_pct": 6.550091388897967,
+      "unified_pct": 4.611454175608834
+    },
+    {
+      "wavelength_nm": 690,
+      "within_group_pct": 6.45890735762016,
+      "unified_pct": 4.547257974850842
+    },
+    {
+      "wavelength_nm": 780,
+      "within_group_pct": 6.44097111002842,
+      "unified_pct": 4.534630336709506
+    },
+    {
+      "wavelength_nm": 365,
+      "within_group_pct": 6.206452779002357,
+      "unified_pct": 4.369522634746755
+    },
+    {
+      "wavelength_nm": 850,
+      "within_group_pct": 6.156406680916092,
+      "unified_pct": 4.334288731234507
+    },
+    {
+      "wavelength_nm": 645,
+      "within_group_pct": 6.144546537675177,
+      "unified_pct": 4.325938846656661
+    },
+    {
+      "wavelength_nm": 470,
+      "within_group_pct": 5.931819361641743,
+      "unified_pct": 4.176172749370208
+    },
+    {
+      "wavelength_nm": 940,
+      "within_group_pct": 5.297007128557461,
+      "unified_pct": 3.729246538852616
+    },
+    {
+      "wavelength_nm": 405,
+      "within_group_pct": 5.287832747502263,
+      "unified_pct": 3.7227875086935356
+    },
+    {
+      "wavelength_nm": 630,
+      "within_group_pct": 4.967676074830522,
+      "unified_pct": 3.497387932201592
+    },
+    {
+      "wavelength_nm": 660,
+      "within_group_pct": 4.958603626893208,
+      "unified_pct": 3.491000665911776
+    },
+    {
+      "wavelength_nm": 430,
+      "within_group_pct": 4.784192704904146,
+      "unified_pct": 3.368210321972229
+    },
+    {
+      "wavelength_nm": 970,
+      "within_group_pct": 4.701444526804612,
+      "unified_pct": 3.3099532063435992
+    },
+    {
+      "wavelength_nm": 490,
+      "within_group_pct": 4.666500785324102,
+      "unified_pct": 3.2853517995853947
+    },
+    {
+      "wavelength_nm": 450,
+      "within_group_pct": 4.622424101915648,
+      "unified_pct": 3.254320537014706
+    },
+    {
+      "wavelength_nm": 515,
+      "within_group_pct": 4.503710242939294,
+      "unified_pct": 3.1707425396745417
+    },
+    {
+      "wavelength_nm": 590,
+      "within_group_pct": 4.331469843709644,
+      "unified_pct": 3.0494803066647296
+    },
+    {
+      "wavelength_nm": 570,
+      "within_group_pct": 4.118087522402145,
+      "unified_pct": 2.8992529681176067
+    },
+    {
+      "wavelength_nm": 540,
+      "within_group_pct": 3.8718554784350228,
+      "unified_pct": 2.72589847275202
+    }
+  ],
+  "top_spectral_bands": [
+    {
+      "wavelength_nm": 630,
+      "within_group_pct": 9.809518827696845,
+      "unified_pct": 2.903333268916888
+    },
+    {
+      "wavelength_nm": 970,
+      "within_group_pct": 6.998245099504026,
+      "unified_pct": 2.0712777230272246
+    },
+    {
+      "wavelength_nm": 365,
+      "within_group_pct": 6.498686513169137,
+      "unified_pct": 1.9234228599136483
+    },
+    {
+      "wavelength_nm": 645,
+      "within_group_pct": 6.442073164981224,
+      "unified_pct": 1.9066669496446698
+    },
+    {
+      "wavelength_nm": 490,
+      "within_group_pct": 5.616273450954942,
+      "unified_pct": 1.6622541680080114
+    },
+    {
+      "wavelength_nm": 940,
+      "within_group_pct": 5.5009625857857065,
+      "unified_pct": 1.6281254939115637
+    },
+    {
+      "wavelength_nm": 590,
+      "within_group_pct": 5.484353681724512,
+      "unified_pct": 1.6232097396765077
+    },
+    {
+      "wavelength_nm": 430,
+      "within_group_pct": 5.3054157229559245,
+      "unified_pct": 1.570249289944959
+    },
+    {
+      "wavelength_nm": 570,
+      "within_group_pct": 5.236700825518743,
+      "unified_pct": 1.5499116718309804
+    },
+    {
+      "wavelength_nm": 880,
+      "within_group_pct": 5.18561812570034,
+      "unified_pct": 1.5347926731875288
+    },
+    {
+      "wavelength_nm": 780,
+      "within_group_pct": 5.099934051476965,
+      "unified_pct": 1.5094326705534875
+    },
+    {
+      "wavelength_nm": 660,
+      "within_group_pct": 4.937608224905077,
+      "unified_pct": 1.4613889304915453
+    },
+    {
+      "wavelength_nm": 405,
+      "within_group_pct": 4.807560992141821,
+      "unified_pct": 1.4228987186835935
+    },
+    {
+      "wavelength_nm": 540,
+      "within_group_pct": 4.270338912977103,
+      "unified_pct": 1.2638965532734243
+    },
+    {
+      "wavelength_nm": 470,
+      "within_group_pct": 4.025093782863353,
+      "unified_pct": 1.1913111025692862
+    },
+    {
+      "wavelength_nm": 515,
+      "within_group_pct": 3.9907766177487467,
+      "unified_pct": 1.181154216291558
+    },
+    {
+      "wavelength_nm": 450,
+      "within_group_pct": 3.827205482745314,
+      "unified_pct": 1.1327419010259925
+    },
+    {
+      "wavelength_nm": 850,
+      "within_group_pct": 3.7756045690191855,
+      "unified_pct": 1.1174695260849725
+    },
+    {
+      "wavelength_nm": 690,
+      "within_group_pct": 3.188029368131038,
+      "unified_pct": 0.9435642960024884
+    }
+  ]
+}

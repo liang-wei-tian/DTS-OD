@@ -1,0 +1,127 @@
+{
+  "evaluation": "nested_lovo",
+  "feature_columns": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20"
+  ],
+  "outer_folds": 54,
+  "outer_training_accessions": 53,
+  "inner_training_accessions": 52,
+  "metrics": {
+    "n_correct": 49,
+    "n_total": 54,
+    "accuracy": 0.9074074074074074,
+    "macro_f1": 0.9071320836026718,
+    "confusion_matrix": [
+      [
+        18,
+        1,
+        0
+      ],
+      [
+        2,
+        15,
+        0
+      ],
+      [
+        0,
+        2,
+        16
+      ]
+    ],
+    "classification_report": {
+      "敏感": {
+        "precision": 0.9,
+        "recall": 0.9473684210526315,
+        "f1-score": 0.9230769230769231,
+        "support": 19.0
+      },
+      "中耐": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8823529411764706,
+        "f1-score": 0.8571428571428571,
+        "support": 17.0
+      },
+      "耐盐": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.9411764705882353,
+        "support": 18.0
+      },
+      "accuracy": 0.9074074074074074,
+      "macro avg": {
+        "precision": 0.9111111111111111,
+        "recall": 0.9062034170393303,
+        "f1-score": 0.9071320836026718,
+        "support": 54.0
+      },
+      "weighted avg": {
+        "precision": 0.9123456790123456,
+        "recall": 0.9074074074074074,
+        "f1-score": 0.9083530848236732,
+        "support": 54.0
+      }
+    },
+    "errors": [
+      {
+        "variety": "b7",
+        "true_label": 2,
+        "true_name": "耐盐",
+        "predicted_label": 1,
+        "predicted_name": "中耐"
+      },
+      {
+        "variety": "b10",
+        "true_label": 1,
+        "true_name": "中耐",
+        "predicted_label": 0,
+        "predicted_name": "敏感"
+      },
+      {
+        "variety": "b11",
+        "true_label": 1,
+        "true_name": "中耐",
+        "predicted_label": 0,
+        "predicted_name": "敏感"
+      },
+      {
+        "variety": "b25",
+        "true_label": 2,
+        "true_name": "耐盐",
+        "predicted_label": 1,
+        "predicted_name": "中耐"
+      },
+      {
+        "variety": "b35",
+        "true_label": 0,
+        "true_name": "敏感",
+        "predicted_label": 1,
+        "predicted_name": "中耐"
+      }
+    ],
+    "auc": {
+      "macro_ovr": 0.9874947647780464,
+      "salt_sensitive": 0.9924812030075187,
+      "moderately_tolerant": 0.9769475357710652,
+      "salt_tolerant": 0.9930555555555556
+    }
+  }
+}

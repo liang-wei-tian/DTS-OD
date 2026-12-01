@@ -1,0 +1,11 @@
+﻿group,attribute,raw_feature_count,mean_feature_importance,texture_attribute_contribution_pct
+CK texture,Corr,38,0.0176820098,7.8651
+CK texture,Diss,38,0.0169565572,7.5424
+CK texture,Homo,38,0.0169777791,7.5518
+CK texture,Ener,38,0.0209763085,9.3304
+CK texture,Contr,38,0.0261688488,11.6401
+SH texture,Corr,38,0.0249100347,11.0802
+SH texture,Diss,38,0.0236541160,10.5215
+SH texture,Homo,38,0.0228643411,10.1702
+SH texture,Ener,38,0.0239062110,10.6337
+SH texture,Contr,38,0.0307200307,13.6645

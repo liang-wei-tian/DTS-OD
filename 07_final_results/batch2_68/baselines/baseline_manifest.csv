@@ -1,0 +1,6 @@
+﻿file,scenario,ck_accessions,adjustment
+batch1_ck_baseline.csv,batch1,41,none
+combined_ck_baseline_unadjusted.csv,batch1_plus_batch2_training,95,none
+combined_ck_baseline_adjusted.csv,batch1_plus_batch2_training,95,location_scale
+independent_test_ck_baseline.csv,batch2_training,54,none
+nested_lovo_outer_ck_baselines.csv,batch2_training_outer_folds,53,none

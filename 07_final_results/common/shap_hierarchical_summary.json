@@ -1,0 +1,350 @@
+{
+  "band_normalization": "The 19 wavelengths were evaluated separately for spectral image, CK texture, and SH texture. Every group was first averaged over raw features, and all 57 groups were normalized together to 100%.",
+  "spectral_raw_features_per_band": 4,
+  "texture_raw_features_per_band": 10,
+  "group_totals_pct": {
+    "Spectral image": 17.368895750906663,
+    "CK texture": 36.299745089125835,
+    "SH texture": 46.331359159967505
+  },
+  "top_bands": [
+    {
+      "group": "SH texture",
+      "wavelength_nm": 365,
+      "contribution_pct": 3.6520959973698406
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 470,
+      "contribution_pct": 3.2788612992176653
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 850,
+      "contribution_pct": 3.080156252901573
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 880,
+      "contribution_pct": 3.0469615569668034
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 690,
+      "contribution_pct": 3.0018061143684
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 645,
+      "contribution_pct": 2.771006467452921
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 940,
+      "contribution_pct": 2.7527997030684395
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 780,
+      "contribution_pct": 2.7351060132469063
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 780,
+      "contribution_pct": 2.5871395393346632
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 405,
+      "contribution_pct": 2.5302669666176847
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 430,
+      "contribution_pct": 2.5302112188799684
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 630,
+      "contribution_pct": 2.5017267012507305
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 880,
+      "contribution_pct": 2.3654512870043627
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 660,
+      "contribution_pct": 2.343919525298852
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 690,
+      "contribution_pct": 2.3352603576590747
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 645,
+      "contribution_pct": 2.30630018772751
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 970,
+      "contribution_pct": 2.2192748949183176
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 515,
+      "contribution_pct": 2.1179129120900835
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 540,
+      "contribution_pct": 2.0832905890586746
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 490,
+      "contribution_pct": 2.078705590515271
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 570,
+      "contribution_pct": 2.023676770630652
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 850,
+      "contribution_pct": 2.00695056960435
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 450,
+      "contribution_pct": 1.9344115149665435
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 590,
+      "contribution_pct": 1.922861404970988
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 450,
+      "contribution_pct": 1.8851485635225924
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 405,
+      "contribution_pct": 1.8391276234886071
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 490,
+      "contribution_pct": 1.7772755381906462
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 660,
+      "contribution_pct": 1.7534294069385983
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 630,
+      "contribution_pct": 1.7038050988482263
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 970,
+      "contribution_pct": 1.6655806332388932
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 590,
+      "contribution_pct": 1.6562799571027687
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 940,
+      "contribution_pct": 1.6241757794117826
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 470,
+      "contribution_pct": 1.6226665413684265
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 515,
+      "contribution_pct": 1.60355259383018
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 630,
+      "contribution_pct": 1.603118894899747
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 365,
+      "contribution_pct": 1.4763644686183488
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 430,
+      "contribution_pct": 1.4230200425868949
+    },
+    {
+      "group": "CK texture",
+      "wavelength_nm": 570,
+      "contribution_pct": 1.3791444230743688
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 970,
+      "contribution_pct": 1.2155178957257884
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 365,
+      "contribution_pct": 1.1287500856505788
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 645,
+      "contribution_pct": 1.1189169722227224
+    },
+    {
+      "group": "SH texture",
+      "wavelength_nm": 540,
+      "contribution_pct": 1.116066347701201
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 490,
+      "contribution_pct": 0.975484680782212
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 940,
+      "contribution_pct": 0.9554564568214988
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 590,
+      "contribution_pct": 0.9525716735897419
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 430,
+      "contribution_pct": 0.9214921260724256
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 570,
+      "contribution_pct": 0.9095571071712191
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 880,
+      "contribution_pct": 0.9006846062930122
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 780,
+      "contribution_pct": 0.8858022287660247
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 660,
+      "contribution_pct": 0.8576080251719558
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 405,
+      "contribution_pct": 0.8350202568863667
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 540,
+      "contribution_pct": 0.741710714005394
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 470,
+      "contribution_pct": 0.6991143430217611
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 515,
+      "contribution_pct": 0.6931538303883388
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 450,
+      "contribution_pct": 0.6647433304710177
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 850,
+      "contribution_pct": 0.6557808215594111
+    },
+    {
+      "group": "Spectral image",
+      "wavelength_nm": 690,
+      "contribution_pct": 0.5537254974589684
+    }
+  ],
+  "attribute_normalization": "The 2 x 5 GLCM attribute groups were normalized within the texture attribute layer to 100%.",
+  "attributes": [
+    {
+      "group": "CK texture",
+      "attribute": "Corr",
+      "contribution_pct": 7.865094656628539
+    },
+    {
+      "group": "CK texture",
+      "attribute": "Diss",
+      "contribution_pct": 7.542407738010344
+    },
+    {
+      "group": "CK texture",
+      "attribute": "Homo",
+      "contribution_pct": 7.551847400174197
+    },
+    {
+      "group": "CK texture",
+      "attribute": "Ener",
+      "contribution_pct": 9.330424164637163
+    },
+    {
+      "group": "CK texture",
+      "attribute": "Contr",
+      "contribution_pct": 11.640106221866745
+    },
+    {
+      "group": "SH texture",
+      "attribute": "Corr",
+      "contribution_pct": 11.080175985058746
+    },
+    {
+      "group": "SH texture",
+      "attribute": "Diss",
+      "contribution_pct": 10.521533625036362
+    },
+    {
+      "group": "SH texture",
+      "attribute": "Homo",
+      "contribution_pct": 10.170235643329669
+    },
+    {
+      "group": "SH texture",
+      "attribute": "Ener",
+      "contribution_pct": 10.633667452155096
+    },
+    {
+      "group": "SH texture",
+      "attribute": "Contr",
+      "contribution_pct": 13.664507113103133
+    }
+  ]
+}
